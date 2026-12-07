@@ -15,6 +15,10 @@ A free group voice chat app for Android (like Discord / in-game voice), built to
 - **Mute / Unmute** from the app or from the notification, and a **Leave** button in the notification.
 - **Join / leave sounds** when someone enters or leaves the room; people who leave are removed from the list quickly.
 - **Voice volume 0-100** (set it lower than the game volume) and **Mic sensitivity** buttons.
+- **SPEAKER MODE** There is a third button, SPEAKER, in the Join/Mute row. It becomes enabled only after joining a call.
+When pressed, audio plays through the phone's loudspeaker, and the phone's built-in Echo Canceller (AEC) is activated. The call does not disconnect or restart.
+Pressing it again switches back to Headphone Mode.
+Every new call starts in Headphone Mode by default.
 - **Keeps working in the background**: foreground service with a notification, so the call continues with the screen off or while you play a game.
 - **Settings**: server address, port and your display name.
 
